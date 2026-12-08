@@ -1,1 +1,14 @@
+body {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-thinnest);
+    min-height: 100vh;
+    padding: var(--spacing-thinnest);
+    overflow: hidden;
+}
 
+footer {
+    margin-top: auto;
+    padding: var(--spacing-thinnest);
+    text-align: center;
+}

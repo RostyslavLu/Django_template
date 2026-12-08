@@ -1,0 +1,18 @@
+nav {
+    display: flex;
+    gap: var(--spacing-thinnest);
+}
+
+nav form {
+    margin-left: auto;
+}
+
+nav a,
+nav button {
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    font-size: var(--font-current);
+    color: var(--color-dark);
+    padding: var(--spacing-thinnest) 0;
+}
