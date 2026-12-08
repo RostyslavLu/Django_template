@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+:root{
+    /* colors */
+    --color-primary: #007bff;
+    --color-secondary: #579fdf;
+    --color-success: #28a745;
+    --color-danger: #dc3545;
+    --color-warning: #ffc107;
+    --color-info: #80cfdb;
+    --color-light: #f8f9fa;
+    --color-dark: #343a40;
+    /* spacing */
+	--spacing-pico:      0.1rem;
+	--spacing-nano:      0.3rem;
+	--spacing-micro:     .5rem;
+	--spacing-thinnest:  1rem;
+	--spacing-thinner:   1.5rem;
+	--spacing-thin:      2rem;
+	--spacing-broad:     4rem;
+	--spacing-broader:   6rem;
+	--spacing-broadest:  8rem;
+	--spacing-large:     10rem;
+	--spacing-larger:    12rem;
+	--spacing-mega:      24rem;
+	--spacing-giga:      54rem;
+	--spacing-tera:      78rem;
+    /* line heights */
+    --line-height-tight: 1;
+    --line-height-base: 1.5;
+    --line-height-loose: 2;
+    /* letter spacing */
+    --letter-spacing-tight: -0.05em;
+    --letter-spacing-base: 0em;
+    --letter-spacing-loose: 0.05em;
+    /*border sizes */
+    --border-size-thin: 1px;
+    --border-size-medium: 2px;
+    --border-size-thick: 4px;
+    /* border radius */
+    --border-radius-small: 2px;
+    --border-radius-medium: 4px;
+    --border-radius-large: 8px;
+    /* font family */
+    --main-font: "Lato";
+    /* font sizes */
+    --base-font-size:  clamp(14px, 1.5vw, 20px);
+    --font-miniature:  0.625rem; /* 10px */
+    --font-shortest:   0.75rem; /* 12px */
+    --font-shorter:    0.875rem; /* 14px */
+    --font-short:      0.9375rem; /* 15px */
+    --font-current:    1rem; /* 16px */
+    --font-tall:       1.3125rem; /* 21px */
+    --font-taller:     2rem; /* 32px */
+    --font-tallest:    2.375rem; /* 38px */
+    --font-huge:       2.875rem; /* 46px */
+    --font-huger:      4.5rem; /* 72px */
+    --font-hugest:     6rem; /* 96px */
+    --font-giant:      7.5rem; /* 120px */
+}

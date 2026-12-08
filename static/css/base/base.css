@@ -1,0 +1,21 @@
+html {
+    font-size: var(--base-font-size);
+    font-family: var(--main-font);
+}
+* {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+html { 
+	text-rendering: geometricPrecision; 
+	-webkit-font-smoothing: antialiased;
+}
+
+body { 
+	overscroll-behavior-y: none; 
+}
