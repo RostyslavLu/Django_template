@@ -1,0 +1,37 @@
+section {
+    max-width: 200px;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-micro);
+}
+
+section>form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-nano);
+}
+
+section h3 {
+    margin-bottom: var(--spacing-nano);
+    letter-spacing: var(--spacing-pico);
+    font-size: var(--font-tall);
+    font-weight: 600;
+}
+
+section button {
+    padding: var(--spacing-nano);
+    border: var(--spacing-pico) solid var(--color-primary);
+    border-radius: var(--border-radius-small);
+    background-color: var(--color-primary);
+    color: var(--color-light);
+    cursor: pointer;
+    font-size: var(--font-short);
+}
+
+section button:hover {
+    background-color: var(--color-info);
+    border-color: var(--color-info);
+}

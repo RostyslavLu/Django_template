@@ -12,3 +12,8 @@ footer {
     padding: var(--spacing-thinnest);
     text-align: center;
 }
+
+a {
+    text-decoration: none;
+    color: var(--color-info);
+}

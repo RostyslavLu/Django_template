@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+{% block content %}
+    <section>
+        <h3>Profile</h3>
+        <form method="post" action="{% url 'edit_profile' %}">
+            {% csrf_token %}
+            <label for="username">
+                <input type="text" id="username" name="username" value="{{ user.username }}">
+            </label>
+            <label for="email">
+                <input type="email" id="email" name="email" value="{{ user.email }}">
+            </label>
+            <button type="submit">Update Profile</button>
+        </form>
+        {% if messages %}
+            <ul>
+                {% for message in messages %}
+                    <li>{{ message }}</li>
+                {% endfor %}
+            </ul>
+        {% endif %}
+    </section>
+
+{% endblock %}

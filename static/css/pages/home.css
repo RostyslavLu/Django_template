@@ -9,10 +9,12 @@ nav form {
 
 nav a,
 nav button {
+    display: flex;
+    align-items: center;
     border: none;
     background-color: transparent;
     cursor: pointer;
-    font-size: var(--font-current);
+    font-size: var(--font-shortest);
     color: var(--color-dark);
     padding: var(--spacing-thinnest) 0;
 }

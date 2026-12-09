@@ -2,12 +2,12 @@
 
 :root{
     /* colors */
-    --color-primary: #007bff;
+    --color-primary: #0161c9;
     --color-secondary: #579fdf;
     --color-success: #28a745;
     --color-danger: #dc3545;
     --color-warning: #ffc107;
-    --color-info: #80cfdb;
+    --color-info: #457f88;
     --color-light: #f8f9fa;
     --color-dark: #343a40;
     /* spacing */
