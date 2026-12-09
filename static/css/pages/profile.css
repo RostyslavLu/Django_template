@@ -1,14 +1,10 @@
 section {
-    max-width: 200px;
-}
-
-section {
     display: flex;
-    flex-direction: column;
-    gap: var(--spacing-micro);
+    flex-direction: row;
+    gap: var(--spacing-thin);
 }
 
-section>form {
+section form {
     display: flex;
     flex-direction: column;
     gap: var(--spacing-nano);
@@ -17,8 +13,12 @@ section>form {
 section h3 {
     margin-bottom: var(--spacing-nano);
     letter-spacing: var(--spacing-pico);
-    font-size: var(--font-tall);
+    font-size: var(--font-short);
     font-weight: 600;
+}
+
+section p {
+    font-size: var(--font-miniature);
 }
 
 section button {
@@ -28,10 +28,24 @@ section button {
     background-color: var(--color-primary);
     color: var(--color-light);
     cursor: pointer;
-    font-size: var(--font-short);
+    font-size: var(--font-shortest);
 }
 
 section button:hover {
     background-color: var(--color-info);
     border-color: var(--color-info);
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-nano);
+}
+.profile-edit {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-nano);
+}
+.profile-info span {
+    font-weight: 600;
 }

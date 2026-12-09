@@ -23,7 +23,7 @@ input {
     border: 1px solid var(--color-primary);
     border-radius: var(--border-radius-small);
     min-width: 100%;
-    font-size: var(--font-shorter);
+    font-size: var(--font-miniature);
 }
 
 input:focus {
@@ -45,7 +45,7 @@ input:focus {
     background-color: var(--color-primary);
     color: var(--color-light);
     cursor: pointer;
-    font-size: var(--font-short);
+    font-size: var(--font-shortest);
 }
 
 .login-container button:hover {
@@ -54,7 +54,7 @@ input:focus {
 }
 
 .login-container p {
-    font-size: var(--font-shortest);
+    font-size: var(--font-miniature);
 }
 
 .login-footer {

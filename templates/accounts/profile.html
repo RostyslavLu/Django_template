@@ -2,14 +2,33 @@
 {% block title %}Home{% endblock %}
 {% block content %}
     <section>
-        <h3>Profile</h3>
-        <form method="post" action="{% url 'edit_profile' %}">
-            {% csrf_token %}
-            <label for="username">
-                <input type="text" id="username" name="username" value="{{ user.username }}">
+        <div class="profile-info">
+            <h3>Information about profile</h3>
+            <p><span>Username:</span> {{ user.username }}</p>
+            <p><span>Email:</span> {{ user.email }}</p>
+            <p><span>Last login:</span> {{ user.last_login }}</p>
+            <p><span>Date joined:</span> {{ user.date_joined }}</p>
+        </div>
+        <div class="profile-edit">
+            <h3>Edit Profile</h3>
+            <form method="post" action="{% url 'edit_profile' %}">
+                {% csrf_token %}
+                <label for="username">
+                    <input type="text" id="username" name="username" value="{{ user.username }}">
+                </label>
+                <label for="email">
+                  <input type="email" id="email" name="email" value="{{ user.email }}">
             </label>
-            <label for="email">
-                <input type="email" id="email" name="email" value="{{ user.email }}">
+
+            <h3>Change Password</h3>
+            <label for="old_password">
+                <input type="password" id="old_password" name="old_password" placeholder="Current password" autocomplete="current-password">
+            </label>
+            <label for="new_password1">
+                <input type="password" id="new_password1" name="new_password1" placeholder="New password" autocomplete="new-password">
+            </label>
+            <label for="new_password2">
+                <input type="password" id="new_password2" name="new_password2" placeholder="Confirm new password" autocomplete="new-password">
             </label>
             <button type="submit">Update Profile</button>
         </form>
@@ -20,6 +39,6 @@
                 {% endfor %}
             </ul>
         {% endif %}
+    </div>
     </section>
-
 {% endblock %}
